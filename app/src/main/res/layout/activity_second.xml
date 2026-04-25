@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".SecondActivity"
+    android:background="@color/background"
+    android:orientation="vertical">
+    
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/inputOneInfo"
+        android:textColor="@color/white"
+        android:textStyle="bold"
+        android:textSize="24sp"
+        android:layout_gravity="center"
+        android:layout_marginTop="20dp"/>
+
+    <EditText
+        android:layout_width="300dp"
+        android:layout_height="40dp"
+        android:background="@drawable/edittext_shape"
+        android:text="@string/inputNumber"
+        android:layout_gravity="center"
+        android:layout_marginTop="138dp"
+        android:padding="3dp"/>
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginStart="55dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/our"
+            android:textColor="@color/white"
+            android:textSize="18sp"
+            android:layout_gravity="left"
+            android:layout_marginStart="20dp"
+            android:layout_marginTop="8dp" />
+
+            <Spinner
+                android:id="@+id/sp1"
+                android:layout_width="145dp"
+                android:layout_height="40dp"
+                android:text="@string/bytes"
+                android:background="@drawable/edittext_shape"
+                android:padding="3dp"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginStart="10dp">
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/in"
+            android:textColor="@color/white"
+            android:textSize="18sp"
+            android:layout_gravity="left"
+            android:layout_marginStart="20dp"
+            android:layout_marginTop="8dp"/>
+            <Spinner
+                android:id="@+id/sp2"
+                android:layout_width="145dp"
+                android:layout_height="40dp"
+                android:text="@string/bytes"
+                android:background="@drawable/edittext_shape"
+                android:padding="3dp"/>
+        </LinearLayout>
+    </LinearLayout>
+
+    <EditText
+        android:layout_width="300dp"
+        android:layout_height="40dp"
+        android:background="@drawable/edittext_shape"
+        android:text="@string/res"
+        android:layout_gravity="center"
+        android:layout_marginTop="21dp"
+        android:padding="3dp"/>
+
+    <Button
+        android:id="@+id/btnS"
+        android:layout_width="150dp"
+        android:layout_height="50dp"
+        android:background="@color/button"
+        android:textColor="@color/white"
+        android:text="@string/schet"
+        android:textAllCaps="false"
+        android:textSize="18dp"
+        android:layout_gravity="center"
+        android:gravity="center"
+        android:layout_marginTop="176dp"/>
+</LinearLayout>

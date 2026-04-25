@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Конвертор</string>
+    <string name="title">Конвертер единиц информации</string>
+    <string name="inputLogin">Введите логин</string>
+    <string name="inputPassword">Введите пароль</string>
+    <string name="inputOneInfo">Выбор единиц информации</string>
+    <string name="inputNumber">Введите число</string>
+    <string name="our">Из</string>
+    <string name="in">В</string>
+    <string name="bytes">Байт</string>
+    <string name="Kilobytes">Килобайт</string>
+    <string name="res">Результат</string>
+    <string name="start">Начать</string>
+    <string name="schet">Вычислить</string>
+    <string name="registr">Регистрация</string>
+    <string name="InputingNumber">Введенное число</string>
+</resources>
